@@ -1,5 +1,5 @@
 {
-    "$schema": "https://raw.githubusercontent.com/Open-Systems-Pharmacology/QualificationPlan/v3.3/schemas/OSP_Qualification_Plan_Schema.json",
+    "$schema": "https://raw.githubusercontent.com/Open-Systems-Pharmacology/QualificationPlan/v3.7/schemas/OSP_Qualification_Plan_Schema.json",
     "Projects": [
         {
             "Id": "Verapamil",
@@ -11,15 +11,15 @@
         },
         {
             "Id": "Clarithromycin",
-            "Path": "https://raw.githubusercontent.com/Open-Systems-Pharmacology/Clarithromycin-Model/v2.0/Clarithromycin-Model.json"
+            "Path": "https://raw.githubusercontent.com/Open-Systems-Pharmacology/Clarithromycin-Model/v2.1/Clarithromycin-Model.json"
         },
         {
             "Id": "Erythromycin",
-            "Path": "https://raw.githubusercontent.com/Open-Systems-Pharmacology/Erythromycin-Model/v2.0/Erythromycin-Model.json"
+            "Path": "https://raw.githubusercontent.com/Open-Systems-Pharmacology/Erythromycin-Model/v2.1/Erythromycin-Model.json"
         },
         {
             "Id": "Itraconazole",
-            "Path": "https://raw.githubusercontent.com/Open-Systems-Pharmacology/Itraconazole-Model/v2.0/Itraconazole-Model.json"
+            "Path": "https://raw.githubusercontent.com/Open-Systems-Pharmacology/Itraconazole-Model/v2.1/Itraconazole-Model.json"
         },
         {
             "Id": "Rifampicin",
